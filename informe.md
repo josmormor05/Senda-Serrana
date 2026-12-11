@@ -33,4 +33,6 @@ con el deslizador de Squoosh (en qué zona se nota antes la pérdida: cielo, som
 - [x] red-antes.png: pestaña Red filtrada por Img, con el total de transferencia, antes de optimizar.
 - [x] red-despues.png: la misma pestaña, después de optimizar.
 - [x] squoosh-comparador.png: Squoosh con el deslizador de comparación a la vista.
-```[cite: 6, 7, 8, 9, 10, 11, 12, 13, 15, 16]
+```[cite: 6, 7, 8, 9, 10, 11, 12, 13, 18, 19]
+
+Si me dices cuánto pesan los 4 `foto-X.jpg` optimizados (o mandas una captura con sus tamaños), te relleno esa columna al instante.
