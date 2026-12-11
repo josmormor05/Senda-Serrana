@@ -14,7 +14,7 @@ El ahorro es (peso original − peso WebP) / peso original × 100.
 | foto-2 | 2.401 kB | 1440 | 87,3 kB | | 96,36 % |
 | foto-3 | 2.405 kB | 1440 | 94,1 kB | | 96,09 % |
 | foto-4 | 2.369 kB | 1440 | 88,9 kB | | 96,25 % |
-| Total  | 9.577 kB (9.592 kB en barra de red con logo) | 1440 | 362,6 kB (378 kB en barra de red con logo) | | 96,21 % |
+| Total  | 9.577 kB (9.576.572 bytes / 9,13 MB en Windows) | 1440 | 362,6 kB (362.630 bytes / 354 KB en Windows) | | 96,21 % |
 
 ## 2. Calidad elegida en cada foto
 
@@ -33,3 +33,4 @@ con el deslizador de Squoosh (en qué zona se nota antes la pérdida: cielo, som
 - [x] red-antes.png: pestaña Red filtrada por Img, con el total de transferencia, antes de optimizar.
 - [x] red-despues.png: la misma pestaña, después de optimizar.
 - [x] squoosh-comparador.png: Squoosh con el deslizador de comparación a la vista.
+```[cite: 6, 7, 8, 9, 10, 11, 12, 13, 15, 16]
